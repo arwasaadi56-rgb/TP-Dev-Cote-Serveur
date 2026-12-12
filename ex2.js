@@ -1,0 +1,10 @@
+let couleurs = ["rouge", "bleu","vert"];
+console.log(couleurs);
+couleurs.push("jaune");
+console.log(couleurs);
+couleurs.pop();
+console.log(couleurs);
+couleurs.unshift("noir");
+console.log(couleurs);
+couleurs.shift();
+console.log(couleurs);
